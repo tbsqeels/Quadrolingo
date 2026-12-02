@@ -1,0 +1,12 @@
+[
+  { "id": 1, "en": "Opportunity", "ru": "Возможность" },
+  { "id": 2, "en": "Reliable", "ru": "Надёжный" },
+  { "id": 3, "en": "Achieve", "ru": "Достигать" },
+  { "id": 4, "en": "Environment", "ru": "Окружающая среда" },
+  { "id": 5, "en": "Knowledge", "ru": "Знание" },
+  { "id": 6, "en": "Improve", "ru": "Улучшать" },
+  { "id": 7, "en": "Solution", "ru": "Решение" },
+  { "id": 8, "en": "Experience", "ru": "Опыт" },
+  { "id": 9, "en": "Develop", "ru": "Разрабатывать" },
+  { "id": 10, "en": "Success", "ru": "Успех" }
+]

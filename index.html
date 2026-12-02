@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Тренажёр английских слов</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+  <header class="header">
+    <div class="logo" id="logoBtn">🇬🇧Тренажер</div>
+    <button class="home-btn" id="backHomeBtn" hidden>← На главную</button>
+  </header>
+
+  <!--Главный экран -->
+  <section id="screen-home" class="screen active">
+    <div class="progress-card">
+      <div class="progress-header">
+        <span>Цель на сегодня</span>
+        <strong id="dailyText">0 / 10 упражнений</strong>
+      </div>
+      <div class="progress-bar">
+        <div class="progress-fill" id="progressFill"></div>
+      </div>
+      <div class="stats-row">
+        <div class="stat-box">
+          <span class="stat-num" id="statNew">0</span>
+          <span class="stat-label">Новые</span>
+        </div>
+        <div class="stat-box">
+          <span class="stat-num" id="statLearning">0</span>
+          <span class="stat-label">На повторении</span>
+        </div>
+        <div class="stat-box">
+          <span class="stat-num" id="statLearned">0</span>
+          <span class="stat-label">Изучено слов</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="menu-grid">
+      <div class="menu-card" id="btnNewWords">
+        <div class="menu-icon">✨</div>
+        <h3>Учить новые слова</h3>
+        <p>Знакомство со словами, которые вы ещё не открывали</p>
+      </div>
+
+      <div class="menu-card" id="btnRepeatWords">
+        <div class="menu-icon">🔁</div>
+        <h3>Повторять слова</h3>
+        <p>Закрепление начатых и уже изученных слов</p>
+      </div>
+
+      <div class="menu-card" id="btnQuiz">
+        <div class="menu-icon">🎯</div>
+        <h3>Пройти тест</h3>
+        <p>Проверка знаний с выбором правильного перевода</p>
+      </div>
+
+      <div class="menu-card" id="btnDict">
+        <div class="menu-icon">📚</div>
+        <h3>Мой словарь</h3>
+        <p>Список слов и добавление новых в коллекцию</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Карточки -->
+  <section id="screen-cards" class="screen">
+    <h2 id="cardsTitle">Изучение слов</h2>
+    <div class="flashcard" id="flashcardBox">
+      <div class="badge" id="cardStatus">Новое слово</div>
+      <div class="word" id="cardWord">Word</div>
+      <div class="hint" id="cardHint">Нажмите на карточку, чтобы увидеть перевод</div>
+    </div>
+
+    <div class="card-actions" id="cardActions">
+      <button class="btn secondary" id="btnDontKnow">Не помню</button>
+      <button class="btn primary" id="btnKnow">Помню</button>
+    </div>
+  </section>
+
+  <!-- Тест -->
+  <section id="screen-quiz" class="screen">
+    <h2>Проверка знаний</h2>
+    <div class="quiz-box">
+      <div class="quiz-sub">Выберите правильный перевод слова:</div>
+      <div class="quiz-word" id="quizWord">...</div>
+      <div class="options" id="quizOptions"></div>
+      <div class="quiz-feedback" id="quizFeedback"></div>
+    </div>
+  </section>
+
+  <!-- Словарь -->
+  <section id="screen-dict" class="screen">
+    <h2>Мой словарь</h2>
+    <form class="add-form" id="addWordForm">
+      <input type="text" id="enInput" placeholder="Английское слово" required>
+      <input type="text" id="ruInput" placeholder="Перевод" required>
+      <button class="btn primary" type="submit">Добавить</button>
+    </form>
+
+    <div class="dict-actions">
+      <button class="btn secondary small" id="btnReset">Сбросить прогресс</button>
+    </div>
+
+    <ul class="word-list" id="wordList"></ul>
+  </section>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
